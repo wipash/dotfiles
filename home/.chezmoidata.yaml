@@ -27,9 +27,7 @@ brew_packages:
   - restic
   - sops
   - sqlite
-  - talhelper
   - siderolabs/tap/talosctl
-  - llm
   - uv
   - volta
   - just
@@ -58,8 +56,6 @@ brew_packages:
   - btop
   - git-revise
   - git-absorb
-  - zellij
-  - hmans/beans/beans
   - fd
   - dive
   - glow
