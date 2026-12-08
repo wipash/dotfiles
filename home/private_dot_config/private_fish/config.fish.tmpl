@@ -1,5 +1,6 @@
 {{ if .is_wsl -}}
-if not set -q SSH_AUTH_SOCK; or not test -S "$SSH_AUTH_SOCK"
+# herdr and the systemd user session can pass in gpg-agent's empty ssh socket.
+if test "$SSH_AUTH_SOCK" != "$HOME/.ssh/wsl2-ssh-agent.sock"; or not test -S "$SSH_AUTH_SOCK"
     "$HOME/bin/wsl2-ssh-agent" -format fish | source
 end
 
